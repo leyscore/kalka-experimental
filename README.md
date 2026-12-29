@@ -23,7 +23,7 @@ The app does not update itself yet: new versions are put here.
 
 ## What was tried, and what was not
 
-- The editor, files, exports and prototypes are tried on Linux at each version. On a Mac, the app was only opened and looked at.
+- The editor, files, exports and prototypes are tried on Linux at each version. On a Mac, the app was opened, looked at and dictated to.
 - On Windows, the app was opened on one computer in an earlier version. The installer was only run on a simulated Windows.
 - The Build tab opens a site you already have. WordPress was tried on a local site; Shopify, Webflow and GitHub only
   with stand-ins, never a real account. Try it on a copy first.
