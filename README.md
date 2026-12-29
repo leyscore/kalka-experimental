@@ -28,6 +28,11 @@ The app does not update itself yet: new versions are put here.
 - The Build tab opens a site you already have. WordPress was tried on a local site; Shopify, Webflow and GitHub only
   with stand-ins, never a real account. Try it on a copy first.
 
+## Working with others
+
+When you share a document, your computers find each other through public servers (EMQX, HiveMQ, Google, Cloudflare and
+Open Relay). They see your internet address, and cannot read the document.
+
 [Tell us what breaks](https://github.com/leyscore/kalka-experimental/issues).
 
 ## Licences
